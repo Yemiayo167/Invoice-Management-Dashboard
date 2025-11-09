@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Management Dashboard</title>
+    <link rel="stylesheet" href="invoice.css">
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <h2 class="logo">InvoicePro</h2>
+            <nav>
+                <ul>
+                    <li><a href="#">Dashboard</a></li>
+                    <li><a href="#">Invoices</a></li>
+                    <li><a href="#">Clients</a></li>
+                    <li><a href="#">Reports</a></li>
+                    <li><a href="#">Settings</a></li>
+                </ul>
+            </nav>
+
+        </aside>
+       <main class="main-content">
+        <header>
+            <h1>Dashboard</h1>
+            <div class="user-info">
+                <input type="text" placeholder="Search...">
+
+            </div>
+        </header>
+        <section class="cards">
+            <div class="card">
+                <h3>Total Invoices</h3>
+                <p>$150</p>
+            </div>
+            <div class="card">
+                <h3>Paid Invoices</h3>
+                <p>$120</p>
+            </div>
+            <div class="card">
+                <h3>Pending Invoices</h3>
+                <p>$30</p>
+            </div>
+            <div class="card">
+                <h3>Overdue Invoices</h3>
+                <p>$5</p>
+            </div>
+
+        </section>
+        <section class="table-section">
+            <h2>Recent Invoices</h2>
+            <table>
+                <thead>
+                    <tr>
+                        
+                        <th>#</th>
+                        <th>Client</th>
+                        <th>Amount</th>
+                        <th>Status</th>
+                        <th>Date</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tr>
+                <td>INV-001</td>
+                <td>Mary Smith</td>
+                <td>$500</td>
+                <td><span class="status">Paid</span></td>
+                <td>2025-10-01</td>
+                <td><button class="view">View</button></td>
+            </tr>
+            <tr>
+                <td>INV-002</td>
+                <td>Joe Black</td>
+                <td>$350</td>
+                <td><span class="status">Pending</span></td>
+                <td>2025-10-05</td>
+                <td><button class="view">View</button></td>
+            </tr>
+                <tr>
+                    <td>INV-003</td>
+                    <td>Mark David</td>
+                    <td>$750</td>
+                    <td><span class="status">Overdue</span></td>
+                    <td>2025-9-18</td>
+                    <td><button class="view">View</button></td>
+                </tr>
+                
+            </table>
+        </section>
+    </main>
+</div>
+</body>
+</html>
